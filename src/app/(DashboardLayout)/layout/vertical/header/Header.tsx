@@ -102,11 +102,9 @@ const Header = ({ layoutType }: HeaderPropsType) => {
                   <Icon icon="solar:hamburger-menu-line-duotone" height={21} />
                 </span>
               ) : null}
+ 
 
-              {/* App Link Dropwown   */}
-              <AppLinks  />
-
-              <Search />
+               
             </div>
           </Navbar.Collapse>
 
@@ -117,46 +115,6 @@ const Header = ({ layoutType }: HeaderPropsType) => {
 
           <Navbar.Collapse className="xl:block hidden">
             <div className="flex gap-3 items-center">
-              {/* Theme Toggle */}
-              {activeMode === "light" ? (
-                <div
-                  className="h-10 w-10 hover:text-primary hover:bg-lightprimary dark:hover:bg-darkminisidebar  dark:hover:text-primary focus:ring-0 rounded-full flex justify-center items-center cursor-pointer text-darklink  dark:text-white"
-
-                  onClick={toggleMode}
-                >
-                  <span className="flex items-center">
-                    <Icon
-                      icon="solar:moon-line-duotone"
-                      width="20"
-
-                    />
-                  </span>
-                </div>
-              ) : (
-                // Dark Mode Button
-                <div
-                  className="h-10 w-10 hover:text-primary hover:bg-lightprimary dark:hover:bg-darkminisidebar  dark:hover:text-primary focus:ring-0 rounded-full flex justify-center items-center cursor-pointer text-darklink  dark:text-white"
-
-                  onClick={toggleMode}
-                >
-                  <span className="flex items-center">
-
-                    <Icon
-                      icon="solar:sun-bold-duotone"
-                      width="20"
-
-                    />
-                  </span>
-                </div>
-              )}
-              {/* Language Dropdown*/}
-              <Language  />
-
-              {/* Messages Dropdown */}
-              <Messages  />
-
-              {/* Notification Dropdown */}
-              <Notifications />
 
               {/* Profile Dropdown */}
               <Profile  />

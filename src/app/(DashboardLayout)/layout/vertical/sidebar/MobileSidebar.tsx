@@ -7,8 +7,7 @@ import NavItems from "./NavItems";
 import NavCollapse from "./NavCollapse";
 import { CustomizerContext } from "@/app/context/customizerContext";
 import SimpleBar from "simplebar-react";
-import SideProfile from "./SideProfile/SideProfile";
-
+ 
 
 const MobileSidebar = () => {
   const { selectedIconId, setSelectedIconId } = useContext(CustomizerContext) || {};
@@ -20,7 +19,7 @@ const MobileSidebar = () => {
       <div>
         <div className="minisidebar-icon border-e border-ld bg-white dark:bg-darkgray fixed start-0 z-[1] ">
           <IconSidebar />
-          <SideProfile  />
+           
         </div>
         <Sidebar
           className="fixed menu-sidebar pt-8 bg-white dark:bg-darkgray transition-all"

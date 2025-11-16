@@ -42,6 +42,12 @@ const SidebarContent: MenuItem[] = [
             icon: "solar:settings-minimalistic-line-duotone",
             id: uniqueId(),
             url: "/sample-page",
+          },
+          {
+            name: "quickquote",
+            icon: "solar:settings-minimalistic-line-duotone",
+            id: uniqueId(),
+            url: "/quickquote",
           }
          
         ],
@@ -135,6 +141,13 @@ const SidebarContent: MenuItem[] = [
             id: uniqueId(),
             url: "",
             name: "Widgets",
+            icon: "solar:check-circle-bold",
+            color: "text-success",
+          },
+           {
+            id: uniqueId(),
+            url: "/quickquote",
+            name: "Quickquote",
             icon: "solar:check-circle-bold",
             color: "text-success",
           },
